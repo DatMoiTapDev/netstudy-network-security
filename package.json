@@ -15,7 +15,7 @@
     "test": "npm run test:syntax && npm run test:whitespace && npm run test:units && npm run test:e2e"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.1",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.49.0"
   }
 }
